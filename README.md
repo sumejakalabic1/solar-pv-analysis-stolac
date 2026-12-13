@@ -29,6 +29,16 @@ The objective was not only to estimate electricity generation, but also to under
 | Orientation optimization improvement | 0.85% |
 
 *Annual energy values are PVGIS simulation estimates and do not represent measured production or a fully validated device-specific inverter simulation.*
+## Analysis Visualizations
+
+### Monthly Energy Production
+![Monthly PV Energy Production](monthly-energy.png)
+
+### Tilt Angle Optimization
+![Tilt Angle Analysis](tilt-analysis.png)
+
+### Terrain Horizon and Solar Paths
+![Terrain Horizon Analysis](horizon-analysis.png)
 
 ## Engineering Analysis
 

@@ -69,6 +69,9 @@ This is a preliminary engineering study, not an installation-ready electrical de
 Detailed site surveys, local shading measurements, final inverter compatibility verification, protection design, grid connection approvals, and economic feasibility remain outside the completed scope.
 
 ## Project Files
+- [View Engineering Report (PDF)](Stolac_Solar_PV_Engineering_Report.pdf) — Complete technical report, methodology, results, and conclusions.
+
+- [Download Excel Analysis](Stolac_Solar_PV_Analysis.xlsx) — PVGIS simulations, calculations, orientation optimization, terrain horizon analysis, and PV system design.
 
 - **Excel workbook:** PVGIS data, calculations, comparisons, and engineering analysis
 - **Engineering report:** Detailed methodology, technical results, assumptions, and conclusions
